@@ -250,5 +250,17 @@
     "third_party_trackers": 187,
     "unreachable": 11,
     "avg_us_resource_fraction": 0.141
+  },
+  {
+    "date": "2026-11-16",
+    "total": 358,
+    "us_hosted": 125,
+    "us_hosted_pct": 34.9,
+    "analytics": 56,
+    "analytics_pct": 15.6,
+    "us_cdn": 44,
+    "third_party_trackers": 250,
+    "unreachable": 16,
+    "avg_us_resource_fraction": 0.191
   }
 ]
